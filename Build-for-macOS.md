@@ -44,8 +44,7 @@ $ cmake -B build \
   -DUSE_EXTERNAL_GLFW=ON \
   -DCMAKE_PREFIX_PATH="{path of GLFW built in step-1};{path of raylib built in step-2};"
 $ make -C build install
-$ cd bin
-$ ./RaylibIMEInputSampleApp
+$ open bin/RaylibIMEInputSampleApp.app
 ```
 
 # Use internal GLFW for Build
