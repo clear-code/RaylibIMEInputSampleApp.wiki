@@ -54,6 +54,8 @@ $ ./RaylibIMEInputSampleApp
 
 # Use internal GLFW for Build
 
+**We are not currently developing in this way.**
+
 1. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/better-ime-support-for-internal-glfw
     - Refer to: https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux
 
