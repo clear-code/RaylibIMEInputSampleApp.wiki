@@ -53,6 +53,36 @@ $ make -C build -j$(nproc) install
 $ bin/RaylibIMEInputSampleApp
 ```
 
+# Wayland
+
+Basically the same, but some additional options need to be set for building GLFW and raylib.
+
+1. GLFW: in addition to the above steps, please set the following options as well.
+    - Set `GLFW_BUILD_WAYLAND` `ON`
+    - Set `GLFW_BUILD_X11` `OFF`
+
+```sh
+$ git clone --branch=3.4-2022-09-21+im-support-all https://github.com/clear-code/glfw.git
+$ cd glfw
+$ cmake -B build -DCMAKE_INSTALL_PREFIX=bin -DGLFW_BUILD_WAYLAND=ON -DGLFW_BUILD_X11=OFF
+$ make -C build -j$(nproc) install
+```
+
+2. raylib: in addition to the above steps, please set the following options as well.
+    - Set `USE_WAYLAND` `ON` too
+
+```sh
+$ git clone --branch=4.2-2022-11-29+better-ime-support-all https://github.com/clear-code/raylib.git
+$ cd raylib
+$ cmake -B build -DCMAKE_INSTALL_PREFIX=bin \
+  -DUSE_EXTERNAL_GLFW=ON \
+  -DUSE_WAYLAND=ON \
+  -DCMAKE_PREFIX_PATH="{path of GLFW built in step-1}"
+$ make -C build -j$(nproc) install
+```
+
+3. This app: no need to set additional options. Please build it as above.
+
 # Use internal GLFW for Build
 
 **We are not currently developing in this way.**
