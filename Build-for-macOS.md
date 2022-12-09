@@ -35,6 +35,7 @@ $ make -C build install
 
 3. Build and run this app
     - Set `USE_EXTERNAL_GLFW` `ON`
+    - Set `USE_SOFT_FULLSCREEN` `ON`
     - Specify both of the path of GLFW built in step-1 and raylib built in step-2 to `CMAKE_PREFIX_PATH`
         - Ex: `-DCMAKE_PREFIX_PATH="/test/glfw/bin;/test/raylib/bin;"`
 
@@ -42,6 +43,7 @@ $ make -C build install
 $ cmake -B build \
   -DCMAKE_INSTALL_PREFIX=bin \
   -DUSE_EXTERNAL_GLFW=ON \
+  -DUSE_SOFT_FULLSCREEN=ON \
   -DCMAKE_PREFIX_PATH="{path of GLFW built in step-1};{path of raylib built in step-2};"
 $ make -C build install
 $ open bin/RaylibIMEInputSampleApp.app
