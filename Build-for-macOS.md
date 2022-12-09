@@ -9,22 +9,22 @@ $ brew install freetype
 
 # Build
 
-1. Build the forked GLFW in which we are developing IME support: https://github.com/clear-code/glfw/tree/im-support
+1. Build the forked GLFW in which we are developing IME support: https://github.com/clear-code/glfw/tree/3.4-2022-09-21+im-support-all
 
 ```sh
-$ git clone --branch=im-support https://github.com/clear-code/glfw.git
+$ git clone --branch=3.4-2022-09-21+im-support-all https://github.com/clear-code/glfw.git
 $ cd glfw
 $ cmake -B build -DCMAKE_INSTALL_PREFIX=bin
 $ make -C build install
 ```
 
-2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/better-ime-support
+2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-11-29+better-ime-support-all
     - Set `USE_EXTERNAL_GLFW` `ON`
     - Specify the path of GLFW built in step-1 to `CMAKE_PREFIX_PATH`
         - Ex: `-DCMAKE_PREFIX_PATH=/test/glfw/bin`
 
 ```sh
-$ git clone --branch=better-ime-support https://github.com/clear-code/raylib.git
+$ git clone --branch=4.2-2022-11-29+better-ime-support-all https://github.com/clear-code/raylib.git
 $ cd raylib
 $ cmake -B build \
   -DCMAKE_INSTALL_PREFIX=bin \
