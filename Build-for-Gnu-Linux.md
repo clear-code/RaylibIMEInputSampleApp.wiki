@@ -1,3 +1,5 @@
+The following steps assume Ubuntu.
+
 # Prepare
 
 Install dependent packages:
