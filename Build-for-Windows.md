@@ -9,21 +9,16 @@ Install the following tools.
 
 # Build
 
-1. Clone the forked GLFW in which we are developing IME support: https://github.com/clear-code/glfw/tree/3.4-2022-09-21+im-support-all
+1. Build the forked GLFW in which we are developing IME support: https://github.com/clear-code/glfw/tree/3.4-2022-09-21+im-support-all
 
 ```sh
 $ git clone --branch=3.4-2022-09-21+im-support-all https://github.com/clear-code/glfw.git
 $ cd glfw
-```
-
-2. Build the GLFW
-
-```sh
 $ cmake -B build -G "MinGW Makefiles" -D CMAKE_INSTALL_PREFIX=bin
 $ mingw32-make -C build install
 ```
 
-3. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-11-29+better-ime-support-all
+2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-11-29+better-ime-support-all
     - Set `USE_EXTERNAL_GLFW` `ON`
     - Specify the path of GLFW built in step-2 to `CMAKE_PREFIX_PATH`
         - Ex: `-D CMAKE_PREFIX_PATH=C:/test/glfw/bin`
@@ -35,7 +30,7 @@ $ cmake -B build -G "MinGW Makefiles" -D CMAKE_INSTALL_PREFIX=bin -D USE_EXTERNA
 $ mingw32-make -C build install
 ```
 
-4. Build and run this app
+3. Build and run this app
     - Set `USE_EXTERNAL_GLFW` `ON`
     - Set `USE_SOFT_FULLSCREEN` `ON`
     - Specify the path of freetype to `FREETYPE`
