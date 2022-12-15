@@ -25,14 +25,14 @@ $ cmake -B build -DCMAKE_INSTALL_PREFIX=bin
 $ make -C build -j$(nproc) install
 ```
 
-2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-11-29+better-ime-support-all
+2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-12-14+better-ime-support-all
     - Refer to: https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux
     - Set `USE_EXTERNAL_GLFW` `ON`
     - Specify the path of GLFW built in step-1 to `CMAKE_PREFIX_PATH`
         - Ex: `-DCMAKE_PREFIX_PATH=/test/glfw/bin`
 
 ```sh
-$ git clone --branch=4.2-2022-11-29+better-ime-support-all https://github.com/clear-code/raylib.git
+$ git clone --branch=4.2-2022-12-14+better-ime-support-all https://github.com/clear-code/raylib.git
 $ cd raylib
 $ cmake -B build -DCMAKE_INSTALL_PREFIX=bin \
   -DUSE_EXTERNAL_GLFW=ON \
@@ -74,7 +74,7 @@ $ make -C build -j$(nproc) install
     - Set `USE_WAYLAND` `ON` too
 
 ```sh
-$ git clone --branch=4.2-2022-11-29+better-ime-support-all https://github.com/clear-code/raylib.git
+$ git clone --branch=4.2-2022-12-14+better-ime-support-all https://github.com/clear-code/raylib.git
 $ cd raylib
 $ cmake -B build -DCMAKE_INSTALL_PREFIX=bin \
   -DUSE_EXTERNAL_GLFW=ON \
