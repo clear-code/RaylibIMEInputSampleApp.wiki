@@ -37,9 +37,4 @@ However, sometimes, we need to display it on the app side.
 For example, it could be for the workaround to the exclusive fullscreen problem, or for using a custom design.
 This is especially common in games for Windows.
 
-We are developing this feature in a separate branch for GLFW and raylib.
-
-* GLFW: https://github.com/clear-code/glfw/tree/im-support-drawing-candidate
-* raylib: https://github.com/clear-code/raylib/tree/better-ime-support-drawing-candidate
-
-When we use these branches, we can use this feature by turning this option `ON`.
+we can use this feature by turning this option `ON`.
