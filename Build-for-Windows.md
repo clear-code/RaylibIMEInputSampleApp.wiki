@@ -18,13 +18,13 @@ $ cmake -B build -G "MinGW Makefiles" -D CMAKE_INSTALL_PREFIX=bin
 $ mingw32-make -C build install
 ```
 
-2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-11-29+better-ime-support-all
+2. Build the forked raylib in which we are developing IME support: https://github.com/clear-code/raylib/tree/4.2-2022-12-14+better-ime-support-all
     - Set `USE_EXTERNAL_GLFW` `ON`
     - Specify the path of GLFW built in step-2 to `CMAKE_PREFIX_PATH`
         - Ex: `-D CMAKE_PREFIX_PATH=C:/test/glfw/bin`
 
 ```sh
-$ git clone --branch=4.2-2022-11-29+better-ime-support-all https://github.com/clear-code/raylib.git
+$ git clone --branch=4.2-2022-12-14+better-ime-support-all https://github.com/clear-code/raylib.git
 $ cd raylib
 $ cmake -B build -G "MinGW Makefiles" -D CMAKE_INSTALL_PREFIX=bin -D USE_EXTERNAL_GLFW=ON -D CMAKE_PREFIX_PATH="{...}"
 $ mingw32-make -C build install
