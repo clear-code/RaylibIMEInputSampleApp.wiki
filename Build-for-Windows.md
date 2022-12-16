@@ -39,6 +39,7 @@ $ mingw32-make -C build install
         - Ex: `-D GLFW="C:/test/glfw/bin"`
     - Specify the path of raylib built in step-3 to `RAYLIB`
         - Ex: `-D RAYLIB="C:/test/raylib/bin"`
+    - (Optional) Set [[MANAGE_PREEDIT_CANDIDATE|CMake-Build-Options#manage_preedit_candidate]] `ON` to use this feature
 
 ```sh
 $ cmake -B build -G "MinGW Makefiles" -D CMAKE_INSTALL_PREFIX=bin -D USE_EXTERNAL_GLFW=ON -D USE_SOFT_FULLSCREEN=ON -D FREETYPE="{...}" -D GLFW="{...}" -D RAYLIB="{...}"
