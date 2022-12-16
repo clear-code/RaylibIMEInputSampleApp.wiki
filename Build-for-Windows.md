@@ -46,6 +46,16 @@ $ mingw32-make -C build install
 $ bin/RaylibIMEInputSampleApp.exe
 ```
 
+# Note
+
+## `mingw32-make` makes the app need `libwinpthread-1.dll`
+
+In your environment, this will not be a problem, but you need to be careful when distributing the application.
+
+The following method allows you to create an application for Windows that does not depend on `libwinpthread-1.dll`.
+
+* [[Cross-compilation]]
+
 # Use internal GLFW for Build
 
 **We are not currently developing in this way.**
